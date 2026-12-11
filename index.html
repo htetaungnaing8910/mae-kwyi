@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mae Kwyi | Blog & Stories</title>
+  <!-- Google Fonts supporting clean Burmese & English typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=Lora:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Markdown parser & Netlify Identity redirect helper -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Mae Kwyi</h1>
+        <p class="tagline">Writings, Stories &amp; Reflections</p>
+      </div>
+
+      <nav class="filters">
+        <button class="filter-btn active" data-category="All">All Posts</button>
+        <button class="filter-btn" data-category="Literature">Literature</button>
+        <button class="filter-btn" data-category="Stories">Stories</button>
+        <button class="filter-btn" data-category="Essays">Essays</button>
+        <button class="filter-btn" data-category="Updates">Updates</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="https://web.facebook.com/maekwyi/" target="_blank" rel="noopener" class="fb-link">
+          Follow on Facebook
+        </a>
+        <a href="/admin/" class="admin-link">Admin Login</a>
+      </div>
+    </aside>
+
+    <!-- Right Main Feed (Live Synced Content) -->
+    <main class="content-area">
+      <div id="blog-feed">
+        <p class="loading">Loading articles...</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
